@@ -1,1 +1,1 @@
-Welcome to the kiselevsu wiki!
+[Kiselev.su](https://kiselev.su) is my personal website.
